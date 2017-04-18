@@ -11,9 +11,10 @@
 * don't forget to note `optional` and its default value.
 
 # Structure
-1. Functional module should not have states.
-2. Create test cases in tests folder and use pytest to run them.
-3. Add dependencies to requirements.txt.
+* Functional module should not have states.
+* Create test cases in tests folder and use pytest to run them.
+* Add dependencies to requirements.txt.
+* Create `dev_test` folder in root path, use it to write code snippet and do local tests.
 
 # Utilities
 * Invoke self._get_abs_path() on all file path string to get the absolute path.
