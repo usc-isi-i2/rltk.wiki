@@ -15,6 +15,7 @@
 * Create test cases in tests folder and use pytest to run them.
 * Add dependencies to requirements.txt.
 * Create `dev_test` folder in root path, use it to write code snippet and do local tests.
+* If some of the private function will only be used within a method, make this private function to a inner function of the method.
 
 # Utilities
 * Invoke self._get_abs_path() on all file path string to get the absolute path.
